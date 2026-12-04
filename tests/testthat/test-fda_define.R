@@ -45,6 +45,7 @@ test_that("ys_document_namespace is invoked on render fda define", {
     spec, 
     run_pandoc = FALSE, 
     build_dir = temp, 
+    output_dir = temp,
     type = "regulatory", 
     quiet = TRUE
   )
