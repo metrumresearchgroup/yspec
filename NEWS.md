@@ -1,4 +1,4 @@
-# yspec (development version)
+# yspec 0.9.0
 
 - PDF files created by `ys_document()`  are now reproducible across 
   runs (#189). 
